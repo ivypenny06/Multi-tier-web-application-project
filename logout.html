@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Logout</title>
+    <script>
+    // Clear login status
+    localStorage.removeItem("isLoggedIn");
+    
+    // Go back to home
+    window.location.href = "index.php";
+    </script>
+</head>
+<body>
+    <div class="container text-center mt-5">
+        <h3>Logging out...</h3>
+        <p>Redirecting to homepage...</p>
+    </div>
+</body>
+</html>
